@@ -22,3 +22,6 @@ contact-management-web/
 │── style.css
 │── script.js
 │── README.md
+
+## Screenshot
+<img width="1917" height="833" alt="Screenshot 2025-12-02 123807" src="https://github.com/user-attachments/assets/3e0d2b52-1101-44a3-9189-aa4119f5dc49" />
